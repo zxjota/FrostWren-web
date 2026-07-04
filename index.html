@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — FrostWren</title>
+    <style>
+        :root {
+            --primary: #4a7cf7;
+            --primary-dark: #305bd4;
+            --text: #2d3748;
+            --text-light: #4a5568;
+            --bg: #f7f9fc;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+            --accent: #6b8cff;
+            --highlight: #f0f4ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4a7cf7 0%, #6b8cff 50%, #a78bfa 100%);
+            color: #fff;
+            padding: 60px 20px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header .app-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 50px;
+            padding: 8px 24px;
+            margin-top: 16px;
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .meta-bar {
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+            margin-bottom: 40px;
+        }
+
+        .meta-bar .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .meta-item .icon {
+            font-size: 1.1rem;
+        }
+
+        .main-content {
+            padding-bottom: 60px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 6px 16px rgba(0,0,0,0.04);
+            border: 1px solid var(--border);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08), 0 12px 28px rgba(0,0,0,0.06);
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--highlight);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h2 .section-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: #fff;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .card p {
+            color: var(--text-light);
+            margin-bottom: 16px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .card ul li {
+            color: var(--text-light);
+            padding: 10px 0 10px 28px;
+            position: relative;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .card ul li::before {
+            content: '›';
+            position: absolute;
+            left: 8px;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .highlight-box {
+            background: var(--highlight);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 12px 12px 0;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            color: var(--text);
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+
+        .data-table th {
+            background: var(--highlight);
+            color: var(--primary);
+            font-weight: 600;
+            padding: 14px 18px;
+            text-align: left;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .data-table td {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-light);
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tr:hover td {
+            background: #fafbff;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, var(--highlight) 0%, #fef3f0 100%);
+            border: 1px solid rgba(74, 124, 247, 0.2);
+        }
+
+        .contact-section .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .contact-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            padding: 10px 20px;
+            font-size: 0.95rem;
+            color: var(--text);
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .contact-chip:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            box-shadow: 0 2px 8px rgba(74, 124, 247, 0.15);
+        }
+
+        .footer {
+            background: #1a2332;
+            color: rgba(255,255,255,0.7);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer .footer-brand {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .footer p {
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .effective-date {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50px;
+            padding: 6px 18px;
+            font-size: 0.85rem;
+            margin-top: 12px;
+        }
+
+        .rights-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .right-item {
+            background: var(--highlight);
+            border-radius: 10px;
+            padding: 14px 18px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .right-item .right-icon {
+            font-size: 1.3rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .right-item .right-text {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .right-item .right-text strong {
+            color: var(--text);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            .card {
+                padding: 24px;
+            }
+            .card h2 {
+                font-size: 1.25rem;
+            }
+            .data-table {
+                font-size: 0.85rem;
+            }
+            .data-table th,
+            .data-table td {
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==================== HEADER ==================== -->
+<div class="header">
+    <h1>Privacy Policy</h1>
+    <div class="subtitle">Your privacy matters. Here's how we protect it.</div>
+    <div class="app-badge">🧊 FrostWren Mobile Application</div>
+</div>
+
+<!-- ==================== META BAR ==================== -->
+<div class="meta-bar">
+    <div class="container">
+        <div class="meta-item">
+            <span class="icon">📅</span>
+            <span><strong>Effective Date:</strong> July 4, 2026</span>
+        </div>
+        <div class="meta-item">
+            <span class="icon">🔄</span>
+            <span><strong>Last Updated:</strong> July 4, 2026</span>
+        </div>
+        <div class="meta-item">
+            <span class="icon">🌍</span>
+            <span><strong>Jurisdiction:</strong> United States</span>
+        </div>
+        <div class="meta-item">
+            <span class="icon">📧</span>
+            <span><strong>Contact:</strong> ellen654herrenkohl@gmail.com</span>
+        </div>
+    </div>
+</div>
+
+<!-- ==================== MAIN CONTENT ==================== -->
+<div class="main-content">
+    <div class="container">
+
+        <!-- Section 1 -->
+        <div class="card">
+            <h2><span class="section-num">1</span>Introduction</h2>
+            <p>
+                FrostWren ("we," "our," or "us") is committed to protecting the privacy and security of our users' personal information. This Privacy Policy describes how we collect, use, disclose, and safeguard your information when you use our mobile application (the "App").
+            </p>
+            <p>
+                By downloading, accessing, or using FrostWren, you acknowledge that you have read and understood this Privacy Policy and agree to the collection and use of information in accordance with this policy.
+            </p>
+            <div class="highlight-box">
+                <p>🔒 If you do not agree with the terms of this Privacy Policy, please do not access or use the App.</p>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="card">
+            <h2><span class="section-num">2</span>Information We Collect</h2>
+            <p>We may collect the following types of information:</p>
+
+            <h3 style="font-size:1.1rem; color:var(--text); margin:20px 0 12px;">a) Information You Provide Directly</h3>
+            <ul>
+                <li>Account registration information (name, email address, username)</li>
+                <li>Profile information and preferences</li>
+                <li>Communications with us (support requests, feedback)</li>
+                <li>Any content you create or share within the App</li>
+            </ul>
+
+            <h3 style="font-size:1.1rem; color:var(--text); margin:20px 0 12px;">b) Information Collected Automatically</h3>
+            <ul>
+                <li>Device information (model, operating system, unique device identifiers)</li>
+                <li>App usage data (features used, session duration, interaction logs)</li>
+                <li>Log data (IP address, access times, crash reports)</li>
+                <li>Location information (if you grant permission)</li>
+            </ul>
+
+            <h3 style="font-size:1.1rem; color:var(--text); margin:20px 0 12px;">c) Information from Third Parties</h3>
+            <ul>
+                <li>Social media platforms (if you choose to link your account)</li>
+                <li>Analytics providers and advertising partners</li>
+                <li>App stores (download and purchase information)</li>
+            </ul>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="card">
+            <h2><span class="section-num">3</span>How We Use Your Information</h2>
+            <p>We use the collected information for the following purposes:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Purpose</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Service Operation</strong></td>
+                        <td>To provide, maintain, and improve the App's core functionality</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Account Management</strong></td>
+                        <td>To create and manage your account, authenticate users, and personalize your experience</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Analytics & Improvement</strong></td>
+                        <td>To understand usage patterns, diagnose issues, and develop new features</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Communication</strong></td>
+                        <td>To send you updates, security alerts, and support responses</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Security</strong></td>
+                        <td>To detect, prevent, and address fraud, security breaches, or misuse</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Legal Compliance</strong></td>
+                        <td>To comply with applicable laws, regulations, and legal obligations</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="card">
+            <h2><span class="section-num">4</span>Sharing and Disclosure</h2>
+            <p>We do <strong>not</strong> sell your personal information. We may share your information only in the following limited circumstances:</p>
+            <ul>
+                <li><strong>Service Providers:</strong> With trusted third-party vendors who assist in operating the App (hosting, analytics, customer support). These providers are bound by confidentiality agreements.</li>
+                <li><strong>Legal Requirements:</strong> When required by law, court order, or governmental authority, or to protect our rights, property, or safety.</li>
+                <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets, your information may be transferred as part of the transaction.</li>
+                <li><strong>With Your Consent:</strong> For any other purpose disclosed to you at the time of collection with your explicit consent.</li>
+            </ul>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="card">
+            <h2><span class="section-num">5</span>Data Security</h2>
+            <p>
+                We implement industry-standard technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These measures include:
+            </p>
+            <ul>
+                <li>End-to-end encryption for data transmission (TLS/SSL)</li>
+                <li>Secure server infrastructure with regular security audits</li>
+                <li>Access controls and authentication protocols for internal systems</li>
+                <li>Regular data backups and disaster recovery procedures</li>
+            </ul>
+            <div class="highlight-box">
+                <p>⚠️ While we strive to use commercially acceptable means to protect your information, no method of transmission over the Internet or electronic storage is 100% secure. We cannot guarantee absolute security.</p>
+            </div>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="card">
+            <h2><span class="section-num">6</span>Data Retention</h2>
+            <p>
+                We retain your personal information only for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.
+            </p>
+            <ul>
+                <li><strong>Active Accounts:</strong> Data is retained while your account remains active.</li>
+                <li><strong>Deleted Accounts:</strong> Most personal data is deleted within 30 days of account deletion, except where retention is required by law.</li>
+                <li><strong>Backups:</strong> Residual data may remain in encrypted backups for up to 90 days before being permanently purged.</li>
+            </ul>
+        </div>
+
+        <!-- Section 7 -->
+        <div class="card">
+            <h2><span class="section-num">7</span>Your Rights and Choices</h2>
+            <p>Depending on your location, you may have the following rights regarding your personal information:</p>
+
+            <div class="rights-list">
+                <div class="right-item">
+                    <span class="right-icon">📋</span>
+                    <div class="right-text">
+                        <strong>Right to Access</strong>
+                        Request a copy of the personal data we hold about you.
+                    </div>
+                </div>
+                <div class="right-item">
+                    <span class="right-icon">✏️</span>
+                    <div class="right-text">
+                        <strong>Right to Rectification</strong>
+                        Correct inaccurate or incomplete personal information.
+                    </div>
+                </div>
+                <div class="right-item">
+                    <span class="right-icon">🗑️</span>
+                    <div class="right-text">
+                        <strong>Right to Deletion</strong>
+                        Request the deletion of your personal data ("right to be forgotten").
+                    </div>
+                </div>
+                <div class="right-item">
+                    <span class="right-icon">⏸️</span>
+                    <div class="right-text">
+                        <strong>Right to Restrict</strong>
+                        Limit how we process your personal information.
+                    </div>
+                </div>
+                <div class="right-item">
+                    <span class="right-icon">📤</span>
+                    <div class="right-text">
+                        <strong>Right to Data Portability</strong>
+                        Receive your data in a structured, machine-readable format.
+                    </div>
+                </div>
+                <div class="right-item">
+                    <span class="right-icon">🚫</span>
+                    <div class="right-text">
+                        <strong>Right to Object</strong>
+                        Object to certain types of data processing, including marketing.
+                    </div>
+                </div>
+            </div>
+
+            <p style="margin-top:20px;">
+                To exercise any of these rights, please contact us at <a href="mailto:ellen654herrenkohl@gmail.com" style="color:var(--primary);">ellen654herrenkohl@gmail.com</a>. We will respond to your request within a reasonable timeframe.
+            </p>
+        </div>
+
+        <!-- Section 8 -->
+        <div class="card">
+            <h2><span class="section-num">8</span>Children's Privacy</h2>
+            <p>
+                FrostWren is not intended for use by children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If we become aware that a child has provided us with personal information, we will take steps to delete such information promptly.
+            </p>
+            <p>
+                If you are a parent or guardian and believe your child has provided personal information to us, please contact us immediately at <a href="mailto:ellen654herrenkohl@gmail.com" style="color:var(--primary);">ellen654herrenkohl@gmail.com</a>.
+            </p>
+        </div>
+
+        <!-- Section 9 -->
+        <div class="card">
+            <h2><span class="section-num">9</span>Third-Party Links and Services</h2>
+            <p>
+                The App may contain links to third-party websites, services, or advertisements that are not operated by us. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services. We strongly advise you to review the privacy policy of every site you visit.
+            </p>
+        </div>
+
+        <!-- Section 10 -->
+        <div class="card">
+            <h2><span class="section-num">10</span>International Data Transfers</h2>
+            <p>
+                Your information may be transferred to — and maintained on — computers located outside of your state, province, country, or other governmental jurisdiction where the data protection laws may differ from those in your jurisdiction. If you are located outside the United States and choose to provide information to us, please note that we transfer the data to the United States and process it there.
+            </p>
+        </div>
+
+        <!-- Section 11 -->
+        <div class="card">
+            <h2><span class="section-num">11</span>Changes to This Privacy Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. When we do, we will revise the "Last Updated" date at the top of this page. For material changes, we will provide additional notice — such as an in-App notification or email — before the changes take effect.
+            </p>
+            <p>
+                Your continued use of FrostWren after any changes constitutes your acceptance of the updated Privacy Policy.
+            </p>
+        </div>
+
+        <!-- Section 12 -->
+        <div class="card contact-section">
+            <h2><span class="section-num">12</span>Contact Us</h2>
+            <p>
+                If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please reach out to us:
+            </p>
+            <div class="contact-info">
+                <a class="contact-chip" href="mailto:ellen654herrenkohl@gmail.com">
+                    ✉️ ellen654herrenkohl@gmail.com
+                </a>
+                <span class="contact-chip">
+                    📱 App: FrostWren
+                </span>
+                <span class="contact-chip">
+                    🌐 United States
+                </span>
+            </div>
+            <p style="margin-top:20px;">
+                We will make every effort to respond to your inquiry within <strong>5 business days</strong>.
+            </p>
+        </div>
+
+    </div><!-- /container -->
+</div><!-- /main-content -->
+
+<!-- ==================== FOOTER ==================== -->
+<div class="footer">
+    <div class="footer-brand">🧊 FrostWren</div>
+    <p>Privacy Policy &copy; 2026 FrostWren. All rights reserved.</p>
+    <p>This policy is effective as of July 4, 2026.</p>
+    <div class="effective-date">For questions, contact: <a href="mailto:ellen654herrenkohl@gmail.com">ellen654herrenkohl@gmail.com</a></div>
+</div>
+
+</body>
+</html>
